@@ -1,4 +1,4 @@
-// Declare variables for your name age city and marks . Print all values 
+//Q1. Declare variables for your name age city and marks . Print all values 
 
 let name = "Prajkata";
 let age = 21;
