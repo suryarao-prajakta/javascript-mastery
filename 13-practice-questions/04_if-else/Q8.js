@@ -2,7 +2,9 @@
 
 let marks = 97.98;
 
-if (marks >= 80) {
+if (marks < 0 || marks > 100) {
+  console.log("Invalid marks");
+}else if(marks >= 80) {
     console.log("A grade") 
 }else if (marks >= 70) {
     console.log("B grade")
